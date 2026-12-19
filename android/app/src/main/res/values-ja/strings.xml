@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ぼっち美術館</string>
+    <string name="back_press_exit">もう一度戻るを押すと終了します。</string>
+</resources>

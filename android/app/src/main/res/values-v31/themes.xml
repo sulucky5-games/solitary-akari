@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AkariStudio" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">#14111F</item>
+        <item name="android:statusBarColor">#14111F</item>
+        <item name="android:navigationBarColor">#14111F</item>
+        <item name="android:windowSplashScreenBackground">#14111F</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_artwork</item>
+    </style>
+</resources>

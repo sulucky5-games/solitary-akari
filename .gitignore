@@ -1,0 +1,15 @@
+# Sensitive signing & AdMob keys
+android/keystore.properties
+android/admob.properties
+android/*.jks
+android/*.keystore
+android/local.properties
+
+# Build outputs
+android/.gradle/
+android/build/
+android/app/build/
+dist/*.apk
+dist/*.aab
+dist/_edge_tmp*/
+.playwright-mcp/
